@@ -41,8 +41,8 @@ src/ananta/hmtt/
 From the repository root:
 
 ```bash
-pip install -e '.[hmtt]'        # tokenizers>=0.22,<1.0 and regex
-pip install -e '.[hmtt,dev]'    # plus pytest, hypothesis and ruff, to run the tests
+pip install -e .          # tokenizers>=0.22,<1.0 and regex
+pip install -e '.[dev]'   # plus pytest, hypothesis and ruff, to run the tests
 ```
 
 `tokenizers` 1.x is excluded: it has no `trainers` module.
@@ -176,7 +176,7 @@ alphabet, so no merged token can collide with them.
 The Tokenization Fidelity Score (TFS) is retired: it scores one token for a whole formula as
 perfect, and its paper values were never computed (errata E-37, E-45). Its code is in
 `archive/hmtt-v1/`. The replacement metrics are exact round trip as a gate, per-domain bits
-per byte, atom split rate, over-merge rate, boundary F1 and digit alignment (design §8). They
+per byte, atom split rate, over-merge rate, boundary F1 and digit alignment ([design](https://github.com/Prigoistic/ananta-oss/blob/master/docs/design/2026-12-22-ananta-end-to-end-design.md) §8). They
 are not implemented yet.
 
 ## Testing

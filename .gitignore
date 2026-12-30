@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Tool caches
+.hypothesis/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Lean build output; Mathlib comes from `lake exe cache get`
+.lake/
+
+# The RLS-Hard generator rebuilds these from the seed (experiments/rls_hard/README.md)
+experiments/rls_hard/runs*/seed*/items_seed*.jsonl
+
+# Model weights and logs
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# SLEB run outputs: checkpoints, progress logs and raw results
+experiments/sleb_v0/out/
+experiments/sleb_v1/out/
+experiments/matching/out/
